@@ -1,0 +1,251 @@
+
+.research-page {
+  width: 100%;
+  min-height: 100vh;
+  padding: 28px;
+  background: #f3f6fb;
+  color: #172b4d;
+}
+
+.research-heading {
+  margin-bottom: 26px;
+}
+
+.research-heading span {
+  display: inline-block;
+  color: #3974bd;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.8px;
+  margin-bottom: 9px;
+}
+
+.research-heading h1 {
+  color: #142c50;
+  font-size: 30px;
+  font-weight: 800;
+  margin: 0 0 8px;
+}
+
+.research-heading p {
+  color: #718096;
+  font-size: 14px;
+  margin: 0;
+}
+
+/* Student profile card */
+.profile-card {
+  position: relative;
+  overflow: hidden;
+  padding: 32px;
+  margin-bottom: 25px;
+  border-radius: 18px;
+  background: linear-gradient(120deg, #102e59, #2465a8);
+  color: #ffffff;
+  box-shadow: 0 12px 28px rgba(25, 66, 115, 0.16);
+  text-align: center;
+}
+
+.profile-card::before,
+.profile-card::after {
+  content: "";
+  position: absolute;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.profile-card::before {
+  width: 230px;
+  height: 230px;
+  top: -130px;
+  right: -40px;
+}
+
+.profile-card::after {
+  width: 180px;
+  height: 180px;
+  bottom: -125px;
+  left: -35px;
+}
+
+.profile-avatar {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 82px;
+  height: 82px;
+  margin: 0 auto 15px;
+  border: 4px solid rgba(255, 255, 255, 0.35);
+  border-radius: 50%;
+  background: #ffffff;
+  color: #1d5794;
+  font-size: 25px;
+  font-weight: 800;
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.14);
+}
+
+.profile-card h2 {
+  position: relative;
+  z-index: 1;
+  margin: 0 0 8px;
+  font-size: 25px;
+  font-weight: 800;
+}
+
+.profile-card p {
+  position: relative;
+  z-index: 1;
+  margin: 0 0 12px;
+  color: #e0ecfa;
+  font-size: 14px;
+}
+
+.profile-card > span {
+  position: relative;
+  z-index: 1;
+  display: inline-block;
+  padding: 7px 16px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 30px;
+  background: rgba(255, 255, 255, 0.12);
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* Academic details panel */
+.research-panel {
+  padding: 28px;
+  border: 1px solid #e3eaf3;
+  border-radius: 16px;
+  background: #ffffff;
+  box-shadow: 0 5px 18px rgba(30, 64, 110, 0.05);
+}
+
+.research-panel h3 {
+  margin: 0 0 24px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #e8edf4;
+  color: #18385f;
+  font-size: 19px;
+  font-weight: 800;
+}
+
+.profile-form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.profile-form label,
+.project-label {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  color: #344b68;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.profile-form input,
+.project-label textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px 14px;
+  border: 1px solid #dce5f0;
+  border-radius: 9px;
+  outline: none;
+  background: #f9fbfe;
+  color: #233b59;
+  font-family: inherit;
+  font-size: 14px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.profile-form input {
+  min-height: 46px;
+}
+
+.profile-form input:focus,
+.project-label textarea:focus {
+  border-color: #397bc2;
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(57, 123, 194, 0.12);
+}
+
+.profile-form input::placeholder {
+  color: #a1adbd;
+}
+
+.project-label {
+  margin-top: 22px;
+}
+
+.project-label textarea {
+  min-height: 95px;
+  resize: vertical;
+  line-height: 1.6;
+}
+
+.research-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  margin-top: 24px;
+  padding: 0 24px;
+  border: none;
+  border-radius: 9px;
+  background: linear-gradient(110deg, #174b83, #327dc2);
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: 0 5px 13px rgba(37, 100, 164, 0.18);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.research-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(37, 100, 164, 0.25);
+}
+
+@media (max-width: 768px) {
+  .research-page {
+    padding: 20px 15px;
+  }
+
+  .research-heading h1 {
+    font-size: 25px;
+  }
+
+  .profile-card {
+    padding: 27px 18px;
+  }
+
+  .research-panel {
+    padding: 21px 17px;
+  }
+
+  .profile-form {
+    grid-template-columns: 1fr;
+    gap: 17px;
+  }
+}
+
+@media (max-width: 420px) {
+  .profile-card h2 {
+    font-size: 22px;
+  }
+
+  .profile-card p {
+    font-size: 12px;
+  }
+
+  .research-button {
+    width: 100%;
+  }
+}

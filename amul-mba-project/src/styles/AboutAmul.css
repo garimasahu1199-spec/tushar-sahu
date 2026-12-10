@@ -1,0 +1,574 @@
+
+/* =====================================
+   ABOUT AMUL - PROFESSIONAL THEME
+===================================== */
+
+.about-amul-page {
+  width: 100%;
+  min-height: 100vh;
+  box-sizing: border-box;
+  padding: 28px;
+  background: #f3f6fb;
+  color: #18385f;
+}
+
+.about-amul-page * {
+  box-sizing: border-box;
+}
+
+/* =====================================
+   COMPANY OVERVIEW
+===================================== */
+
+.amul-overview {
+  display: grid;
+  grid-template-columns: 1.5fr 0.8fr;
+  align-items: stretch;
+  gap: 25px;
+  padding: 32px;
+  margin-bottom: 32px;
+  border: 1px solid #e0e9f4;
+  border-radius: 17px;
+  background: #ffffff;
+  box-shadow: 0 5px 20px rgba(30, 64, 110, 0.05);
+}
+
+.amul-overview-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.amul-eyebrow,
+.amul-section-heading span,
+.amul-research-purpose span {
+  color: #397bc2;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.7px;
+}
+
+.amul-overview-content h2 {
+  margin: 12px 0;
+  color: #18385f;
+  font-size: 27px;
+  font-weight: 800;
+  line-height: 1.35;
+}
+
+.amul-overview-content p {
+  margin: 0 0 13px;
+  color: #687a91;
+  font-size: 14px;
+  line-height: 1.85;
+}
+
+.amul-overview-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  width: fit-content;
+  max-width: 100%;
+  margin-top: 10px;
+  padding: 10px 14px;
+  border: 1px solid #dceafa;
+  border-radius: 8px;
+  background: #edf5ff;
+  color: #245d96;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+/* Overview visual */
+
+.amul-overview-visual {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 270px;
+  padding: 25px;
+  border-radius: 13px;
+  background: linear-gradient(145deg, #10345f 0%, #286ba9 100%);
+  color: #ffffff;
+  text-align: center;
+}
+
+.amul-logo-circle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100px;
+  height: 100px;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.13);
+  color: #ffffff;
+}
+
+.amul-overview-visual h3 {
+  margin: 15px 0 2px;
+  color: #ffffff;
+  font-size: 35px;
+  font-weight: 900;
+  letter-spacing: 4px;
+}
+
+.amul-overview-visual > span {
+  color: #dcecff;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.amul-visual-line {
+  width: 55px;
+  height: 2px;
+  margin: 16px 0 10px;
+  border-radius: 5px;
+  background: #b9d9f7;
+}
+
+.amul-overview-visual p {
+  margin: 0;
+  color: #e3efff;
+  font-size: 12px;
+}
+
+/* =====================================
+   SECTION HEADINGS
+===================================== */
+
+.amul-section {
+  margin-bottom: 32px;
+}
+
+.amul-section-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.amul-section-heading h2 {
+  margin: 7px 0 0;
+  color: #18385f;
+  font-size: 21px;
+  font-weight: 800;
+  line-height: 1.4;
+}
+
+.amul-section-heading > p {
+  max-width: 300px;
+  margin: 0;
+  color: #78879b;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+/* =====================================
+   HIGHLIGHT CARDS
+===================================== */
+
+.amul-highlights-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.amul-highlight-card {
+  position: relative;
+  min-height: 190px;
+  padding: 23px;
+  overflow: hidden;
+  border: 1px solid #e3eaf3;
+  border-radius: 13px;
+  background: #ffffff;
+  box-shadow: 0 4px 15px rgba(30, 64, 110, 0.04);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.amul-highlight-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 9px 22px rgba(30, 64, 110, 0.09);
+}
+
+.amul-highlight-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 47px;
+  height: 47px;
+  margin-bottom: 17px;
+  border-radius: 11px;
+  background: #edf5ff;
+  color: #286ba9;
+}
+
+.amul-card-number {
+  position: absolute;
+  top: 20px;
+  right: 22px;
+  color: #e8eef6;
+  font-size: 28px;
+  font-weight: 900;
+}
+
+.amul-highlight-card h3 {
+  margin: 0 0 9px;
+  color: #24466e;
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.amul-highlight-card p {
+  margin: 0;
+  color: #718096;
+  font-size: 13px;
+  line-height: 1.75;
+}
+
+/* =====================================
+   COOPERATIVE MODEL
+===================================== */
+
+.amul-cooperative,
+.amul-product-section {
+  padding: 27px;
+  margin-bottom: 25px;
+  border: 1px solid #e3eaf3;
+  border-radius: 15px;
+  background: #ffffff;
+  box-shadow: 0 4px 16px rgba(30, 64, 110, 0.04);
+}
+
+.amul-cooperative-intro {
+  margin: 0 0 25px;
+  color: #718096;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.amul-process {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  gap: 15px;
+}
+
+.amul-process-item {
+  height: 100%;
+  min-width: 0;
+  padding: 22px 15px;
+  border: 1px solid #e2ebf6;
+  border-radius: 12px;
+  background: #f7faff;
+  text-align: center;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.amul-process-item:hover {
+  transform: translateY(-3px);
+  border-color: #b7d3f1;
+}
+
+.amul-process-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  margin: 0 auto 13px;
+  border-radius: 50%;
+  background: #e4f0ff;
+  color: #286ba9;
+}
+
+.amul-process-item h4 {
+  margin: 0 0 8px;
+  color: #24466e;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.amul-process-item p {
+  margin: 0;
+  color: #78879b;
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+.amul-process-arrow {
+  color: #397bc2;
+  font-size: 24px;
+  font-weight: 800;
+}
+
+/* =====================================
+   PRODUCT CATEGORIES
+===================================== */
+
+.amul-product-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.amul-product-tags span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 11px 19px;
+  border: 1px solid #dbe8f6;
+  border-radius: 8px;
+  background: #f2f7fd;
+  color: #285d92;
+  font-size: 12px;
+  font-weight: 700;
+  transition: all 0.2s ease;
+}
+
+.amul-product-tags span:hover {
+  transform: translateY(-2px);
+  border-color: #286ba9;
+  background: #e5f1ff;
+}
+
+/* =====================================
+   RESEARCH PURPOSE
+===================================== */
+
+.amul-research-purpose {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 27px;
+  border: 1px solid #cfe1f5;
+  border-radius: 15px;
+  background: linear-gradient(110deg, #eaf3ff, #f7faff);
+}
+
+.amul-purpose-icon {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 55px;
+  height: 55px;
+  border-radius: 12px;
+  background: #d6e9ff;
+  color: #225d98;
+}
+
+.amul-research-purpose h2 {
+  margin: 8px 0;
+  color: #18385f;
+  font-size: 20px;
+  font-weight: 800;
+  line-height: 1.4;
+}
+
+.amul-research-purpose p {
+  margin: 0;
+  color: #61758e;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* =====================================
+   TABLET RESPONSIVE
+===================================== */
+
+@media (max-width: 900px) {
+  .amul-overview {
+    grid-template-columns: 1fr;
+  }
+
+  .amul-overview-visual {
+    min-height: 220px;
+  }
+
+  .amul-process {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .amul-process-arrow {
+    transform: rotate(90deg);
+    text-align: center;
+  }
+}
+
+/* =====================================
+   MOBILE RESPONSIVE
+===================================== */
+
+@media (max-width: 600px) {
+  .about-amul-page {
+    padding: 18px 13px;
+  }
+
+  .amul-overview {
+    gap: 20px;
+    padding: 21px;
+  }
+
+  .amul-overview-content h2 {
+    font-size: 22px;
+  }
+
+  .amul-overview-content p {
+    font-size: 13px;
+  }
+
+  .amul-overview-tag {
+    align-items: flex-start;
+    font-size: 10px;
+  }
+
+  .amul-highlights-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .amul-highlight-card {
+    min-height: auto;
+  }
+
+  .amul-section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .amul-section-heading h2 {
+    font-size: 19px;
+  }
+
+  .amul-cooperative,
+  .amul-product-section {
+    padding: 20px;
+  }
+
+  .amul-research-purpose {
+    flex-direction: column;
+    padding: 21px;
+  }
+
+  .amul-research-purpose h2 {
+    font-size: 18px;
+  }
+}
+
+/* =====================================
+   SMALL MOBILE
+===================================== */
+
+@media (max-width: 380px) {
+  .about-amul-page {
+    padding: 14px 10px;
+  }
+
+  .amul-overview {
+    padding: 16px;
+  }
+
+  .amul-overview-visual {
+    padding: 18px;
+  }
+
+  .amul-product-tags {
+    gap: 8px;
+  }
+
+  .amul-product-tags span {
+    padding: 9px 13px;
+    font-size: 11px;
+  }
+}
+
+/* =====================================
+   ABOUT AMUL - HEADING FIX
+===================================== */
+
+.about-amul-page .research-heading {
+  position: relative;
+  overflow: hidden;
+  padding: 38px 40px;
+  margin-bottom: 30px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 20px;
+  background: linear-gradient(120deg, #173e70 0%, #2868a7 100%);
+  box-shadow: 0 8px 24px rgba(23, 62, 112, 0.13);
+}
+
+/* Decorative circle */
+.about-amul-page .research-heading::after {
+  content: "";
+  position: absolute;
+  top: -100px;
+  right: -25px;
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.07);
+  pointer-events: none;
+}
+
+/* Small heading */
+.about-amul-page .research-heading span {
+  position: relative;
+  z-index: 1;
+  display: inline-block;
+  margin-bottom: 12px;
+  color: #a9d2ff !important;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+/* Main title */
+.about-amul-page .research-heading h1 {
+  position: relative;
+  z-index: 1;
+  margin: 0 0 12px;
+  color: #ffffff !important;
+  font-size: 34px;
+  font-weight: 800;
+  line-height: 1.3;
+}
+
+/* Description */
+.about-amul-page .research-heading p {
+  position: relative;
+  z-index: 1;
+  max-width: 850px;
+  margin: 0;
+  color: #e1edfa !important;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.8;
+}
+
+/* Responsive heading */
+@media (max-width: 600px) {
+  .about-amul-page .research-heading {
+    padding: 27px 21px;
+    border-radius: 14px;
+  }
+
+  .about-amul-page .research-heading h1 {
+    font-size: 26px;
+  }
+
+  .about-amul-page .research-heading p {
+    font-size: 12px;
+  }
+
+  .about-amul-page .research-heading::after {
+    width: 140px;
+    height: 140px;
+    top: -65px;
+    right: -35px;
+  }
+}

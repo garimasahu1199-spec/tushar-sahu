@@ -1,0 +1,212 @@
+
+.global-search {
+  width: 100%;
+  max-width: 430px;
+  position: relative;
+  z-index: 1000;
+}
+
+.global-search-input {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #f3f6fb;
+  border: 1px solid #dce5f1;
+  border-radius: 12px;
+  padding: 0 14px;
+  height: 45px;
+  color: #55708f;
+}
+
+.global-search-input:focus-within {
+  border-color: #3978c5;
+  box-shadow: 0 0 0 3px rgba(57, 120, 197, 0.12);
+}
+
+.global-search-input input {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #18385f;
+  font-size: 14px;
+}
+
+.global-search-input button {
+  border: none;
+  background: transparent;
+  color: #64748b;
+  cursor: pointer;
+  display: flex;
+}
+
+.global-search-results {
+  position: absolute;
+  top: 53px;
+  left: 0;
+  width: 100%;
+  max-height: 420px;
+  overflow-y: auto;
+  background: white;
+  border: 1px solid #e1e8f0;
+  border-radius: 13px;
+  box-shadow: 0 12px 35px rgba(24, 56, 95, 0.15);
+  padding: 10px;
+}
+
+.search-section {
+  margin-bottom: 10px;
+}
+
+.search-section h4 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #55708f;
+  font-size: 12px;
+  text-transform: uppercase;
+  padding: 8px;
+  margin: 0;
+}
+
+.search-result {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 11px;
+  border: none;
+  border-radius: 8px;
+  background: white;
+  color: #18385f;
+  text-align: left;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.search-result:hover {
+  background: #edf4fc;
+}
+
+.search-result > span:last-child {
+  color: #3978c5;
+  white-space: nowrap;
+}
+
+.response-result {
+  align-items: flex-start;
+}
+
+.response-result small {
+  display: block;
+  margin-top: 4px;
+  color: #718096;
+}
+
+.search-empty {
+  padding: 22px 12px;
+  text-align: center;
+  color: #718096;
+  font-size: 14px;
+}
+
+@media (max-width: 600px) {
+  .global-search {
+    max-width: 100%;
+  }
+}
+
+/* FINAL SEARCH DROPDOWN FIX */
+
+.topbar,
+.topbar-right,
+.main-area {
+  overflow: visible !important;
+}
+
+.layout-search {
+  position: relative !important;
+  z-index: 99999 !important;
+}
+
+.layout-search .layout-search-dropdown {
+  position: absolute !important;
+  top: calc(100% + 10px) !important;
+  right: 0 !important;
+  left: auto !important;
+  width: 390px !important;
+  max-width: 90vw !important;
+  max-height: 420px !important;
+  overflow-y: auto !important;
+  display: block !important;
+  padding: 12px !important;
+  background: #fff !important;
+  border: 1px solid #dce6f2 !important;
+  border-radius: 14px !important;
+  box-shadow: 0 15px 40px rgba(20, 50, 90, 0.18) !important;
+  z-index: 999999 !important;
+}
+
+.layout-search .layout-search-section {
+  display: block !important;
+  width: 100% !important;
+  margin-bottom: 14px !important;
+}
+
+.layout-search .layout-search-section h4 {
+  display: block !important;
+  margin: 5px 0 9px !important;
+  padding: 5px 8px !important;
+  font-size: 11px !important;
+  font-weight: 800 !important;
+  color: #8292a6 !important;
+  letter-spacing: 1px !important;
+}
+
+.layout-search .layout-search-section button,
+.layout-search .layout-search-result {
+  width: 100% !important;
+  min-height: 58px !important;
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  box-sizing: border-box !important;
+  gap: 12px !important;
+  margin: 4px 0 !important;
+  padding: 10px 12px !important;
+  white-space: normal !important;
+  text-align: left !important;
+  border: 1px solid #edf1f6 !important;
+  border-radius: 10px !important;
+  background: #fff !important;
+  color: #18385f !important;
+  cursor: pointer !important;
+}
+
+.layout-search .layout-search-section button:hover {
+  background: #f0f6ff !important;
+  border-color: #d6e5f7 !important;
+}
+
+.layout-search .layout-search-section button span {
+  min-width: 0;
+}
+
+.layout-search .layout-search-section button strong,
+.layout-search .layout-search-section button small {
+  display: block !important;
+}
+
+.layout-search .layout-search-section button small {
+  margin-top: 5px !important;
+  color: #8292a6 !important;
+  font-size: 11px !important;
+}
+
+@media (max-width: 500px) {
+  .layout-search .layout-search-dropdown {
+    width: 320px !important;
+  }
+}
